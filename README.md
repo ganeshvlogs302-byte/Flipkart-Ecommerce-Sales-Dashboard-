@@ -58,6 +58,4 @@ The objective of this project is to demonstrate practical data analytics skills,
 
 ## Author
 
-Data Analytics Portfolio Project
-
-**GitHub:** [Add your GitHub profile link here]
+Gouli Ganesh
