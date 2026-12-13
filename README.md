@@ -7,7 +7,7 @@ The dashboard helps understand sales patterns and product performance through in
 
 ## Dashboard Preview
 
-![Flipkart Dashboard](Images/Flipkart_Dashboard_Screenshot.webp.png)
+![Flipkart Dashboard](Flipkart_Dashboard_Screenshot.webp.png)
 
 ## Key Performance Indicators (KPIs)
 
